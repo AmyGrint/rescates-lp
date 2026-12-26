@@ -7,7 +7,5 @@ window.RESCATES_CONFIG = {
   updatesCsvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vSHoRhrUowUDpbp5eV1W89qTJoQkBw1vRhD3uSeXIWDGUOS2N5qURp-ha5ygzvi5sxojalw6rXnv-bq/pub?gid=1141159260&single=true&output=csv",
   donationsCsvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vSHoRhrUowUDpbp5eV1W89qTJoQkBw1vRhD3uSeXIWDGUOS2N5qURp-ha5ygzvi5sxojalw6rXnv-bq/pub?gid=589127139&single=true&output=csv",
   contactUrl: "",
-  whatsappBySpecies: { perro: "5492213517074", gato: "5492214953642" },
-  demo: false,
-  privatePrototype: true
+  whatsappBySpecies: { perro: "5492213517074", gato: "5492214953642" }
 };
