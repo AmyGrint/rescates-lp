@@ -48,7 +48,7 @@ function ageLabel(p,current=today()){
   if(months===null)return fallback;
   const unit=(n,singular,plural)=>n+' '+(n===1?singular:plural);
   let age;
-  if(months<1){
+  if(months<2){
     const days=Math.round((Date.parse(now+'T00:00:00Z')-Date.parse(birth+'T00:00:00Z'))/86400000);
     age=days===0?'Menos de 1 día':unit(days,'día','días');
   }else if(months<12)age=unit(months,'mes','meses');
